@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.serena/
+node_modules/
+*.log
+*.tmp
+docs/claude-session-manifest.md
+docs/claude-tmux-checklist.md
+docs/claude-prompts/*.local.md
+tmuxdialogs/
+claude-tmux-dialogs/
